@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Context docBase="C:/Users/WELCOME/IdeaProjects/BorradorFinalModulo3/src/main/webapp">
+  <Resources cacheMaxSize="10240">
+    <PreResources base="C:/Users/WELCOME/IdeaProjects/BorradorFinalModulo3/target/classes" className="org.apache.catalina.webresources.DirResourceSet" webAppMount="/WEB-INF/classes"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/javax/servlet/jstl/1.2/jstl-1.2.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/jstl-1.2.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/jstl/jstl/1.2/jstl-1.2.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/jstl-1.2.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/junit-4.13.2.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/hamcrest-core-1.3.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/org/junit/jupiter/junit-jupiter/6.0.0/junit-jupiter-6.0.0.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/junit-jupiter-6.0.0.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/org/junit/jupiter/junit-jupiter-api/6.0.0/junit-jupiter-api-6.0.0.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/junit-jupiter-api-6.0.0.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/opentest4j-1.3.0.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/org/junit/platform/junit-platform-commons/6.0.0/junit-platform-commons-6.0.0.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/junit-platform-commons-6.0.0.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/apiguardian-api-1.1.2.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/jspecify-1.0.0.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/org/junit/jupiter/junit-jupiter-params/6.0.0/junit-jupiter-params-6.0.0.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/junit-jupiter-params-6.0.0.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/org/junit/jupiter/junit-jupiter-engine/6.0.0/junit-jupiter-engine-6.0.0.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/junit-jupiter-engine-6.0.0.jar"/>
+    <PostResources base="C:/Users/WELCOME/.m2/repository/org/junit/platform/junit-platform-engine/6.0.0/junit-platform-engine-6.0.0.jar" className="org.apache.catalina.webresources.FileResourceSet" webAppMount="/WEB-INF/lib/junit-platform-engine-6.0.0.jar"/>
+  </Resources>
+</Context>
